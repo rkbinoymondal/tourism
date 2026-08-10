@@ -19,4 +19,6 @@ public class Tourism {
     private String description;
     private String famousFor;
     private String imageUrl;
+    private String latitude;
+    private String longitude;
 }
